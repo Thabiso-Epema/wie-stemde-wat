@@ -40,8 +40,8 @@ endpoint. A token lets us group votes per party.
 > Zuid-Holland en Overijssel.
 >
 > Het project is open en non-commercieel; u kunt het hier bekijken:
-> – Website: https://carefulcamel61097.github.io/wie-stemde-wat/
-> – Broncode: https://github.com/carefulCamel61097/wie-stemde-wat
+> – Website: https://thabiso-epema.github.io/wie-stemde-wat/
+> – Broncode: https://github.com/Thabiso-Epema/wie-stemde-wat
 > (Provincie Utrecht, Noord-Holland en Limburg zijn er al in opgenomen.)
 >
 > Alvast hartelijk dank,
@@ -108,8 +108,8 @@ Drenthe brands its PS as the *Drents Parlement*, so its griffie lives on `@drent
 > Provinciale Staten en zou uw provincie daar graag aan toevoegen.
 >
 > Het project is open en non-commercieel; u kunt het hier bekijken:
-> – Website: https://carefulcamel61097.github.io/wie-stemde-wat/
-> – Broncode: https://github.com/carefulCamel61097/wie-stemde-wat
+> – Website: https://thabiso-epema.github.io/wie-stemde-wat/
+> – Broncode: https://github.com/Thabiso-Epema/wie-stemde-wat
 > (Provincie Utrecht, Noord-Holland en Limburg zijn er al in opgenomen, zo ziet het resultaat eruit.)
 >
 > Met vriendelijke groet,
@@ -181,8 +181,8 @@ Drenthe brands its PS as the *Drents Parlement*, so its griffie lives on `@drent
 > kwestie van publiceren; het werk van registreren doet u immers al.
 >
 > Het project is open en non-commercieel; u kunt het hier bekijken:
-> – Website: https://carefulcamel61097.github.io/wie-stemde-wat/
-> – Broncode: https://github.com/carefulCamel61097/wie-stemde-wat
+> – Website: https://thabiso-epema.github.io/wie-stemde-wat/
+> – Broncode: https://github.com/Thabiso-Epema/wie-stemde-wat
 > (Utrecht, Drenthe, Noord-Holland, Limburg en vier Notubiz-provincies zijn er al in opgenomen.)
 >
 > Met vriendelijke groet,
@@ -233,8 +233,8 @@ Drenthe brands its PS as the *Drents Parlement*, so its griffie lives on `@drent
 > data beschikbaar stellen.
 >
 > Het project is open en non-commercieel; u kunt het hier bekijken:
-> – Website: https://carefulcamel61097.github.io/wie-stemde-wat/
-> – Broncode: https://github.com/carefulCamel61097/wie-stemde-wat
+> – Website: https://thabiso-epema.github.io/wie-stemde-wat/
+> – Broncode: https://github.com/Thabiso-Epema/wie-stemde-wat
 > (Utrecht, Drenthe, Noord-Holland en Limburg zijn er al in opgenomen, zo ziet het resultaat eruit.)
 >
 > Met vriendelijke groet,
@@ -271,7 +271,7 @@ province before concluding "no structured votes".
 > > kunnen toevoegen: het stemgedrag per fractie op alle moties en amendementen van deze Statenperiode wordt
 > > nu automatisch ingelezen.
 > >
-> > U kunt het resultaat hier bekijken: https://carefulcamel61097.github.io/wie-stemde-wat/
+> > U kunt het resultaat hier bekijken: https://thabiso-epema.github.io/wie-stemde-wat/
 > >
 > > Nogmaals dank voor het meedenken.
 > >
@@ -337,8 +337,8 @@ Flevoland/Drenthe, the `statengriffie@` form *is* right for Utrecht.)
 > gespreid. Dat is minder belasting dan één gemiddelde bezoeker.
 >
 > Het project is open en non-commercieel; u kunt het hier bekijken:
-> – Website: https://carefulcamel61097.github.io/wie-stemde-wat/
-> – Broncode: https://github.com/carefulCamel61097/wie-stemde-wat
+> – Website: https://thabiso-epema.github.io/wie-stemde-wat/
+> – Broncode: https://github.com/Thabiso-Epema/wie-stemde-wat
 >
 > Wellicht ten overvloede: het gaat om dezelfde software (GemeenteOplossingen) als bij het Drents
 > Parlement. Daar bleek een vergelijkbare vraag met één instelling bij de leverancier opgelost;
@@ -392,8 +392,8 @@ proposing a fix.
 > Dank nogmaals voor uw reactie. Een token bleek uiteindelijk niet nodig: via de openbare API en het
 > publieksportaal kon ik het stemgedrag per fractie voor **Zuid-Holland, Fryslân, Gelderland en
 > Overijssel** opnemen in een open, non-commercieel overzicht:
-> – Website: https://carefulcamel61097.github.io/wie-stemde-wat/
-> – Broncode: https://github.com/carefulCamel61097/wie-stemde-wat
+> – Website: https://thabiso-epema.github.io/wie-stemde-wat/
+> – Broncode: https://github.com/Thabiso-Epema/wie-stemde-wat
 >
 > Ik loop nu tegen één probleem aan. De gegevens worden wekelijks automatisch ververst via GitHub
 > Actions, dat draait op cloudservers van Microsoft Azure. Vanaf die servers zijn uw systemen niet
@@ -501,8 +501,8 @@ control, and open asking is what has actually worked on this project (§2, §3c,
 > alleen nieuwe vergaderingen.
 >
 > Het project is open en non-commercieel:
-> – Website: https://carefulcamel61097.github.io/wie-stemde-wat/
-> – Broncode: https://github.com/carefulCamel61097/wie-stemde-wat
+> – Website: https://thabiso-epema.github.io/wie-stemde-wat/
+> – Broncode: https://github.com/Thabiso-Epema/wie-stemde-wat
 >
 > Alvast dank voor het meedenken.
 >
@@ -602,8 +602,8 @@ exception on the public portal.
 > Provincie [NAAM] is daarin opgenomen sinds juni: op elke motie en elk amendement is te zien hoe elke
 > fractie stemde, met exacte aantallen, op basis van de gegevens in uw eigen vergaderportaal.
 >
-> – Website: https://carefulcamel61097.github.io/wie-stemde-wat/
-> – Broncode: https://github.com/carefulCamel61097/wie-stemde-wat
+> – Website: https://thabiso-epema.github.io/wie-stemde-wat/
+> – Broncode: https://github.com/Thabiso-Epema/wie-stemde-wat
 >
 > Sinds begin oktober kan ik die gegevens niet meer bijwerken. Het publieksportaal van Notubiz geeft nu
 > een beveiligingscontrole (Cloudflare, HTTP 403) bij geautomatiseerd ophalen. Voor bezoekers is het

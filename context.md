@@ -83,5 +83,5 @@ view is already possible by deselecting parties.)
   [outreach.md](outreach.md)); GO
   Flevoland/Drenthe via the griffie lobby. See the **NEXT** pointer at the top of [roadmap.md](roadmap.md).
 
-Repo: https://github.com/carefulCamel61097/wie-stemde-wat ·
-Live: https://carefulcamel61097.github.io/wie-stemde-wat/
+Repo: https://github.com/Thabiso-Epema/wie-stemde-wat ·
+Live: https://thabiso-epema.github.io/wie-stemde-wat/
