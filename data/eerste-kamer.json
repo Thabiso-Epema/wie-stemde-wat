@@ -3,7 +3,7 @@
     "province": "2023–2027",
     "body": "Eerste Kamer",
     "term": "2023–2027",
-    "generated_at": "2026-12-17T15:30:55+00:00",
+    "generated_at": "2026-12-24T14:44:56+00:00",
     "source": "https://www.eerstekamer.nl",
     "sourceName": "",
     "license": "Open data - Eerste Kamer der Staten-Generaal (eerstekamer.nl)",
@@ -14935,7 +14935,7 @@
       "type": "wetsvoorstel",
       "result": "accepted",
       "resultLabel": "Aangenomen",
-      "source": "https://www.eerstekamer.nl/verslagdeel/20260623/verzamelwet_gegevensverwerking_vws",
+      "source": "https://www.eerstekamer.nl/verslagdeel/20260623/_2",
       "votes": {
         "50plus": {
           "agree": 1,

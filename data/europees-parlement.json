@@ -3,7 +3,7 @@
     "province": "Europese fracties",
     "body": "Europees Parlement",
     "term": "2024–2029",
-    "generated_at": "2026-12-17T15:54:09+00:00",
+    "generated_at": "2026-12-24T15:08:20+00:00",
     "source": "https://howtheyvote.eu",
     "sourceName": "HowTheyVote.eu",
     "license": "Open data - HowTheyVote.eu (ODbL 1.0) op basis van hoofdelijke stemmingen (roll-call) van het Europees Parlement",
@@ -14,7 +14,7 @@
     "note": "Stemmen per Europese fractie met exacte aantallen (voor/tegen/onthouding), op basis van hoofdelijke stemmingen (roll-call). Alleen eindstemmingen; stemmingen bij handopsteken worden niet hoofdelijk geregistreerd. Bron: HowTheyVote.eu (ODbL), Europees Parlement.",
     "granularity": "member",
     "counts": {
-      "moties": 797,
+      "moties": 802,
       "parties": 9
     },
     "types": [
@@ -65,12 +65,132 @@
   ],
   "moties": [
     {
+      "id": 203310,
+      "date": "2026-12-17",
+      "title": "The crackdown on press freedom and freedom of expression in Tunisia, particularly the cases of Sonia Dahmani, Zied el-Heni, Mourad Zghidi, Borhen Bsaies and Mohamed Yousfi",
+      "type": "overig",
+      "result": "accepted",
+      "resultLabel": "Aangenomen",
+      "source": "https://howtheyvote.eu/votes/203310",
+      "votes": {
+        "epp": {
+          "agree": 147,
+          "disagree": 1,
+          "abstain": 3
+        },
+        "sd": {
+          "agree": 106,
+          "disagree": 0,
+          "abstain": 0
+        },
+        "pfe": {
+          "agree": 10,
+          "disagree": 14,
+          "abstain": 31
+        },
+        "ecr": {
+          "agree": 32,
+          "disagree": 0,
+          "abstain": 29
+        },
+        "renew": {
+          "agree": 70,
+          "disagree": 0,
+          "abstain": 0
+        },
+        "green-efa": {
+          "agree": 45,
+          "disagree": 0,
+          "abstain": 0
+        },
+        "gue-ngl": {
+          "agree": 39,
+          "disagree": 0,
+          "abstain": 0
+        },
+        "esn": {
+          "agree": 0,
+          "disagree": 2,
+          "abstain": 24
+        },
+        "ni": {
+          "agree": 12,
+          "disagree": 0,
+          "abstain": 10
+        }
+      },
+      "totals": {
+        "agree": 461,
+        "disagree": 17
+      }
+    },
+    {
+      "id": 203345,
+      "date": "2026-12-17",
+      "title": "The continued restriction of women's rights and the institutionalisation of child marriage in Afghanistan through the application of Decree 18",
+      "type": "overig",
+      "result": "accepted",
+      "resultLabel": "Aangenomen",
+      "source": "https://howtheyvote.eu/votes/203345",
+      "votes": {
+        "epp": {
+          "agree": 149,
+          "disagree": 0,
+          "abstain": 2
+        },
+        "sd": {
+          "agree": 103,
+          "disagree": 0,
+          "abstain": 1
+        },
+        "pfe": {
+          "agree": 32,
+          "disagree": 1,
+          "abstain": 21
+        },
+        "ecr": {
+          "agree": 57,
+          "disagree": 0,
+          "abstain": 4
+        },
+        "renew": {
+          "agree": 71,
+          "disagree": 0,
+          "abstain": 0
+        },
+        "green-efa": {
+          "agree": 46,
+          "disagree": 0,
+          "abstain": 0
+        },
+        "gue-ngl": {
+          "agree": 40,
+          "disagree": 0,
+          "abstain": 0
+        },
+        "esn": {
+          "agree": 1,
+          "disagree": 0,
+          "abstain": 25
+        },
+        "ni": {
+          "agree": 11,
+          "disagree": 0,
+          "abstain": 11
+        }
+      },
+      "totals": {
+        "agree": 510,
+        "disagree": 1
+      }
+    },
+    {
       "id": 201823,
       "date": "2026-12-17",
       "title": "Strategic political relations with Australia – potential for deeper ties in the face of a volatile international order",
       "type": "initiatiefverslag",
-      "result": null,
-      "resultLabel": null,
+      "result": "accepted",
+      "resultLabel": "Aangenomen",
       "source": "https://howtheyvote.eu/votes/201823",
       "votes": {
         "epp": {
@@ -125,12 +245,72 @@
       }
     },
     {
+      "id": 203337,
+      "date": "2026-12-17",
+      "title": "Israeli settler attacks on churches in the West Bank and violations of freedom of religion",
+      "type": "overig",
+      "result": "accepted",
+      "resultLabel": "Aangenomen",
+      "source": "https://howtheyvote.eu/votes/203337",
+      "votes": {
+        "epp": {
+          "agree": 136,
+          "disagree": 0,
+          "abstain": 14
+        },
+        "sd": {
+          "agree": 100,
+          "disagree": 0,
+          "abstain": 1
+        },
+        "pfe": {
+          "agree": 28,
+          "disagree": 18,
+          "abstain": 10
+        },
+        "ecr": {
+          "agree": 22,
+          "disagree": 5,
+          "abstain": 34
+        },
+        "renew": {
+          "agree": 69,
+          "disagree": 0,
+          "abstain": 1
+        },
+        "green-efa": {
+          "agree": 44,
+          "disagree": 0,
+          "abstain": 0
+        },
+        "gue-ngl": {
+          "agree": 19,
+          "disagree": 0,
+          "abstain": 20
+        },
+        "esn": {
+          "agree": 26,
+          "disagree": 0,
+          "abstain": 1
+        },
+        "ni": {
+          "agree": 18,
+          "disagree": 1,
+          "abstain": 3
+        }
+      },
+      "totals": {
+        "agree": 462,
+        "disagree": 24
+      }
+    },
+    {
       "id": 201843,
       "date": "2026-12-17",
       "title": "Future revision of the EPPO Regulation",
       "type": "initiatiefverslag",
-      "result": null,
-      "resultLabel": null,
+      "result": "accepted",
+      "resultLabel": "Aangenomen",
       "source": "https://howtheyvote.eu/votes/201843",
       "votes": {
         "epp": {
@@ -185,132 +365,12 @@
       }
     },
     {
-      "id": 201747,
-      "date": "2026-12-17",
-      "title": "Deliberations of the Committee on Petitions in 2025",
-      "type": "initiatiefverslag",
-      "result": null,
-      "resultLabel": null,
-      "source": "https://howtheyvote.eu/votes/201747",
-      "votes": {
-        "epp": {
-          "agree": 144,
-          "disagree": 2,
-          "abstain": 2
-        },
-        "sd": {
-          "agree": 1,
-          "disagree": 97,
-          "abstain": 3
-        },
-        "pfe": {
-          "agree": 0,
-          "disagree": 44,
-          "abstain": 16
-        },
-        "ecr": {
-          "agree": 5,
-          "disagree": 23,
-          "abstain": 30
-        },
-        "renew": {
-          "agree": 19,
-          "disagree": 10,
-          "abstain": 42
-        },
-        "green-efa": {
-          "agree": 1,
-          "disagree": 43,
-          "abstain": 1
-        },
-        "gue-ngl": {
-          "agree": 0,
-          "disagree": 36,
-          "abstain": 2
-        },
-        "esn": {
-          "agree": 21,
-          "disagree": 2,
-          "abstain": 4
-        },
-        "ni": {
-          "agree": 3,
-          "disagree": 7,
-          "abstain": 11
-        }
-      },
-      "totals": {
-        "agree": 194,
-        "disagree": 264
-      }
-    },
-    {
-      "id": 201624,
-      "date": "2026-12-17",
-      "title": "Conclusion, on behalf of the Union, of the Agreement on Digital Trade between the European Union and the Republic of Korea",
-      "type": "wetgeving",
-      "result": null,
-      "resultLabel": null,
-      "source": "https://howtheyvote.eu/votes/201624",
-      "votes": {
-        "epp": {
-          "agree": 151,
-          "disagree": 0,
-          "abstain": 1
-        },
-        "sd": {
-          "agree": 96,
-          "disagree": 0,
-          "abstain": 8
-        },
-        "pfe": {
-          "agree": 54,
-          "disagree": 0,
-          "abstain": 7
-        },
-        "ecr": {
-          "agree": 61,
-          "disagree": 0,
-          "abstain": 0
-        },
-        "renew": {
-          "agree": 71,
-          "disagree": 0,
-          "abstain": 0
-        },
-        "green-efa": {
-          "agree": 2,
-          "disagree": 36,
-          "abstain": 8
-        },
-        "gue-ngl": {
-          "agree": 3,
-          "disagree": 35,
-          "abstain": 1
-        },
-        "esn": {
-          "agree": 26,
-          "disagree": 1,
-          "abstain": 0
-        },
-        "ni": {
-          "agree": 9,
-          "disagree": 13,
-          "abstain": 0
-        }
-      },
-      "totals": {
-        "agree": 473,
-        "disagree": 85
-      }
-    },
-    {
       "id": 201631,
       "date": "2026-12-17",
-      "title": "Conclusion, on behalf of the Union, of the Agreement on Digital Trade between the European Union and the Republic of Korea",
+      "title": "EU-Korea Digital Trade Agreement (Resolution)",
       "type": "wetgeving",
-      "result": null,
-      "resultLabel": null,
+      "result": "accepted",
+      "resultLabel": "Aangenomen",
       "source": "https://howtheyvote.eu/votes/201631",
       "votes": {
         "epp": {
@@ -365,12 +425,132 @@
       }
     },
     {
+      "id": 201624,
+      "date": "2026-12-17",
+      "title": "EU-Korea Digital Trade Agreement",
+      "type": "wetgeving",
+      "result": "accepted",
+      "resultLabel": "Aangenomen",
+      "source": "https://howtheyvote.eu/votes/201624",
+      "votes": {
+        "epp": {
+          "agree": 151,
+          "disagree": 0,
+          "abstain": 1
+        },
+        "sd": {
+          "agree": 96,
+          "disagree": 0,
+          "abstain": 8
+        },
+        "pfe": {
+          "agree": 54,
+          "disagree": 0,
+          "abstain": 7
+        },
+        "ecr": {
+          "agree": 61,
+          "disagree": 0,
+          "abstain": 0
+        },
+        "renew": {
+          "agree": 71,
+          "disagree": 0,
+          "abstain": 0
+        },
+        "green-efa": {
+          "agree": 2,
+          "disagree": 36,
+          "abstain": 8
+        },
+        "gue-ngl": {
+          "agree": 3,
+          "disagree": 35,
+          "abstain": 1
+        },
+        "esn": {
+          "agree": 26,
+          "disagree": 1,
+          "abstain": 0
+        },
+        "ni": {
+          "agree": 9,
+          "disagree": 13,
+          "abstain": 0
+        }
+      },
+      "totals": {
+        "agree": 473,
+        "disagree": 85
+      }
+    },
+    {
+      "id": 201747,
+      "date": "2026-12-17",
+      "title": "Deliberations of the Committee on Petitions in 2025",
+      "type": "initiatiefverslag",
+      "result": "rejected",
+      "resultLabel": "Verworpen",
+      "source": "https://howtheyvote.eu/votes/201747",
+      "votes": {
+        "epp": {
+          "agree": 144,
+          "disagree": 2,
+          "abstain": 2
+        },
+        "sd": {
+          "agree": 1,
+          "disagree": 97,
+          "abstain": 3
+        },
+        "pfe": {
+          "agree": 0,
+          "disagree": 44,
+          "abstain": 16
+        },
+        "ecr": {
+          "agree": 5,
+          "disagree": 23,
+          "abstain": 30
+        },
+        "renew": {
+          "agree": 19,
+          "disagree": 10,
+          "abstain": 42
+        },
+        "green-efa": {
+          "agree": 1,
+          "disagree": 43,
+          "abstain": 1
+        },
+        "gue-ngl": {
+          "agree": 0,
+          "disagree": 36,
+          "abstain": 2
+        },
+        "esn": {
+          "agree": 21,
+          "disagree": 2,
+          "abstain": 4
+        },
+        "ni": {
+          "agree": 3,
+          "disagree": 7,
+          "abstain": 11
+        }
+      },
+      "totals": {
+        "agree": 194,
+        "disagree": 264
+      }
+    },
+    {
       "id": 203350,
       "date": "2026-12-17",
       "title": "Acceleration of industrial capacity and decarbonisation in strategic sectors (Industrial Accelerator Act)",
       "type": "wetgeving",
-      "result": null,
-      "resultLabel": null,
+      "result": "accepted",
+      "resultLabel": "Aangenomen",
       "source": "https://howtheyvote.eu/votes/203350",
       "votes": {
         "epp": {
@@ -425,12 +605,72 @@
       }
     },
     {
+      "id": 203153,
+      "date": "2026-12-16",
+      "title": "The International Court of Justice’s judgment on Myanmar",
+      "type": "overig",
+      "result": "accepted",
+      "resultLabel": "Aangenomen",
+      "source": "https://howtheyvote.eu/votes/203153",
+      "votes": {
+        "epp": {
+          "agree": 153,
+          "disagree": 0,
+          "abstain": 0
+        },
+        "sd": {
+          "agree": 106,
+          "disagree": 0,
+          "abstain": 0
+        },
+        "pfe": {
+          "agree": 31,
+          "disagree": 11,
+          "abstain": 32
+        },
+        "ecr": {
+          "agree": 29,
+          "disagree": 5,
+          "abstain": 36
+        },
+        "renew": {
+          "agree": 58,
+          "disagree": 0,
+          "abstain": 2
+        },
+        "green-efa": {
+          "agree": 42,
+          "disagree": 0,
+          "abstain": 0
+        },
+        "gue-ngl": {
+          "agree": 37,
+          "disagree": 0,
+          "abstain": 0
+        },
+        "esn": {
+          "agree": 2,
+          "disagree": 21,
+          "abstain": 2
+        },
+        "ni": {
+          "agree": 6,
+          "disagree": 5,
+          "abstain": 12
+        }
+      },
+      "totals": {
+        "agree": 464,
+        "disagree": 42
+      }
+    },
+    {
       "id": 201773,
       "date": "2026-12-16",
-      "title": "Simplifying and reducing the burden of the rules on medical devices and in vitro diagnostic medical devices, and support of the European Medicines Agency for the expert panels on medical devices and the list of Union harmonisation legislation",
+      "title": "Simplifying and reducing the burden of the rules on medical devices and in vitro diagnostic medical devices",
       "type": "wetgeving",
-      "result": null,
-      "resultLabel": null,
+      "result": "accepted",
+      "resultLabel": "Aangenomen",
       "source": "https://howtheyvote.eu/votes/201773",
       "votes": {
         "epp": {
@@ -489,8 +729,8 @@
       "date": "2026-12-16",
       "title": "Recommendation to the Council on EU priorities for the 71st session of the UN Commission on the Status of Women",
       "type": "initiatiefverslag",
-      "result": null,
-      "resultLabel": null,
+      "result": "accepted",
+      "resultLabel": "Aangenomen",
       "source": "https://howtheyvote.eu/votes/201815",
       "votes": {
         "epp": {
@@ -549,8 +789,8 @@
       "date": "2026-12-16",
       "title": "Introducing a book-and-claim mechanism for aviation",
       "type": "initiatiefverslag",
-      "result": null,
-      "resultLabel": null,
+      "result": "accepted",
+      "resultLabel": "Aangenomen",
       "source": "https://howtheyvote.eu/votes/201619",
       "votes": {
         "epp": {
@@ -609,8 +849,8 @@
       "date": "2026-12-16",
       "title": "Evaluating the successes achieved and lessons learned from EU enlargements since 2004 in the implementation of the EU budget",
       "type": "initiatiefverslag",
-      "result": null,
-      "resultLabel": null,
+      "result": "accepted",
+      "resultLabel": "Aangenomen",
       "source": "https://howtheyvote.eu/votes/201633",
       "votes": {
         "epp": {
@@ -665,72 +905,12 @@
       }
     },
     {
-      "id": 201760,
-      "date": "2026-12-16",
-      "title": "EU–Indonesia Comprehensive Economic Partnership Agreement (Interim report)",
-      "type": "wetgeving",
-      "result": null,
-      "resultLabel": null,
-      "source": "https://howtheyvote.eu/votes/201760",
-      "votes": {
-        "epp": {
-          "agree": 165,
-          "disagree": 0,
-          "abstain": 0
-        },
-        "sd": {
-          "agree": 106,
-          "disagree": 13,
-          "abstain": 2
-        },
-        "pfe": {
-          "agree": 13,
-          "disagree": 11,
-          "abstain": 51
-        },
-        "ecr": {
-          "agree": 53,
-          "disagree": 4,
-          "abstain": 15
-        },
-        "renew": {
-          "agree": 69,
-          "disagree": 0,
-          "abstain": 0
-        },
-        "green-efa": {
-          "agree": 33,
-          "disagree": 10,
-          "abstain": 3
-        },
-        "gue-ngl": {
-          "agree": 3,
-          "disagree": 37,
-          "abstain": 0
-        },
-        "esn": {
-          "agree": 1,
-          "disagree": 2,
-          "abstain": 24
-        },
-        "ni": {
-          "agree": 5,
-          "disagree": 10,
-          "abstain": 8
-        }
-      },
-      "totals": {
-        "agree": 448,
-        "disagree": 87
-      }
-    },
-    {
       "id": 203096,
       "date": "2026-12-16",
-      "title": "EU-Indonesia Investment Protection Agreement",
+      "title": "EU–Indonesia Investment Protection Agreement",
       "type": "wetgeving",
-      "result": null,
-      "resultLabel": null,
+      "result": "accepted",
+      "resultLabel": "Aangenomen",
       "source": "https://howtheyvote.eu/votes/203096",
       "votes": {
         "epp": {
@@ -785,12 +965,72 @@
       }
     },
     {
+      "id": 201760,
+      "date": "2026-12-16",
+      "title": "EU–Indonesia Comprehensive Economic Partnership Agreement (Interim report)",
+      "type": "wetgeving",
+      "result": "accepted",
+      "resultLabel": "Aangenomen",
+      "source": "https://howtheyvote.eu/votes/201760",
+      "votes": {
+        "epp": {
+          "agree": 165,
+          "disagree": 0,
+          "abstain": 0
+        },
+        "sd": {
+          "agree": 106,
+          "disagree": 13,
+          "abstain": 2
+        },
+        "pfe": {
+          "agree": 13,
+          "disagree": 11,
+          "abstain": 51
+        },
+        "ecr": {
+          "agree": 53,
+          "disagree": 4,
+          "abstain": 15
+        },
+        "renew": {
+          "agree": 69,
+          "disagree": 0,
+          "abstain": 0
+        },
+        "green-efa": {
+          "agree": 33,
+          "disagree": 10,
+          "abstain": 3
+        },
+        "gue-ngl": {
+          "agree": 3,
+          "disagree": 37,
+          "abstain": 0
+        },
+        "esn": {
+          "agree": 1,
+          "disagree": 2,
+          "abstain": 24
+        },
+        "ni": {
+          "agree": 5,
+          "disagree": 10,
+          "abstain": 8
+        }
+      },
+      "totals": {
+        "agree": 448,
+        "disagree": 87
+      }
+    },
+    {
       "id": 203095,
       "date": "2026-12-16",
-      "title": "EU-Indonesia Comprehensive Economic Partnership Agreement",
+      "title": "EU–Indonesia Comprehensive Economic Partnership Agreement",
       "type": "wetgeving",
-      "result": null,
-      "resultLabel": null,
+      "result": "accepted",
+      "resultLabel": "Aangenomen",
       "source": "https://howtheyvote.eu/votes/203095",
       "votes": {
         "epp": {
@@ -849,8 +1089,8 @@
       "date": "2026-12-16",
       "title": "Dock dues scheme in the French outermost regions",
       "type": "overig",
-      "result": null,
-      "resultLabel": null,
+      "result": "accepted",
+      "resultLabel": "Aangenomen",
       "source": "https://howtheyvote.eu/votes/201618",
       "votes": {
         "epp": {
@@ -909,8 +1149,8 @@
       "date": "2026-12-16",
       "title": "2000 Hague Convention on the International Protection of Adults: authorisation for certain Member States to become parties",
       "type": "wetgeving",
-      "result": null,
-      "resultLabel": null,
+      "result": "accepted",
+      "resultLabel": "Aangenomen",
       "source": "https://howtheyvote.eu/votes/201783",
       "votes": {
         "epp": {
@@ -969,8 +1209,8 @@
       "date": "2026-12-15",
       "title": "Suspending the application of the rules on extended producer responsibility for batteries and waste batteries and packaging and packaging waste (Omnibus VIII on environmental legislation)",
       "type": "wetgeving",
-      "result": null,
-      "resultLabel": null,
+      "result": "accepted",
+      "resultLabel": "Aangenomen",
       "source": "https://howtheyvote.eu/votes/201788",
       "votes": {
         "epp": {
@@ -1025,12 +1265,72 @@
       }
     },
     {
+      "id": 202878,
+      "date": "2026-12-15",
+      "title": "Simplification of technical requirements and testing procedures for motor vehicles (Omnibus IX on automotive)",
+      "type": "wetgeving",
+      "result": "accepted",
+      "resultLabel": "Aangenomen",
+      "source": "https://howtheyvote.eu/votes/202878",
+      "votes": {
+        "epp": {
+          "agree": 166,
+          "disagree": 0,
+          "abstain": 4
+        },
+        "sd": {
+          "agree": 121,
+          "disagree": 0,
+          "abstain": 2
+        },
+        "pfe": {
+          "agree": 0,
+          "disagree": 76,
+          "abstain": 0
+        },
+        "ecr": {
+          "agree": 0,
+          "disagree": 75,
+          "abstain": 1
+        },
+        "renew": {
+          "agree": 69,
+          "disagree": 0,
+          "abstain": 1
+        },
+        "green-efa": {
+          "agree": 4,
+          "disagree": 0,
+          "abstain": 45
+        },
+        "gue-ngl": {
+          "agree": 1,
+          "disagree": 6,
+          "abstain": 31
+        },
+        "esn": {
+          "agree": 0,
+          "disagree": 27,
+          "abstain": 0
+        },
+        "ni": {
+          "agree": 2,
+          "disagree": 12,
+          "abstain": 8
+        }
+      },
+      "totals": {
+        "agree": 363,
+        "disagree": 196
+      }
+    },
+    {
       "id": 201688,
       "date": "2026-12-15",
       "title": "Simplification of some requirements and reduction of administrative burden in waste and industrial emissions legislation (Omnibus VIII on environmental legislation)",
       "type": "wetgeving",
-      "result": null,
-      "resultLabel": null,
+      "result": "accepted",
+      "resultLabel": "Aangenomen",
       "source": "https://howtheyvote.eu/votes/201688",
       "votes": {
         "epp": {
@@ -1089,8 +1389,8 @@
       "date": "2026-12-15",
       "title": "Simplification of some requirements and reduction of administrative burden in waste and industrial emissions legislation (Omnibus VIII on environmental legislation)",
       "type": "wetgeving",
-      "result": null,
-      "resultLabel": null,
+      "result": "rejected",
+      "resultLabel": "Verworpen",
       "source": "https://howtheyvote.eu/votes/202477",
       "votes": {
         "epp": {
@@ -1145,12 +1445,312 @@
       }
     },
     {
+      "id": 201647,
+      "date": "2026-12-15",
+      "title": "Simplification of some requirements and reduction of administrative burden in the areas of batteries and industrial emissions reporting (Omnibus VIII on environmental legislation)",
+      "type": "wetgeving",
+      "result": "accepted",
+      "resultLabel": "Aangenomen",
+      "source": "https://howtheyvote.eu/votes/201647",
+      "votes": {
+        "epp": {
+          "agree": 167,
+          "disagree": 1,
+          "abstain": 1
+        },
+        "sd": {
+          "agree": 114,
+          "disagree": 6,
+          "abstain": 3
+        },
+        "pfe": {
+          "agree": 9,
+          "disagree": 0,
+          "abstain": 67
+        },
+        "ecr": {
+          "agree": 73,
+          "disagree": 0,
+          "abstain": 1
+        },
+        "renew": {
+          "agree": 70,
+          "disagree": 0,
+          "abstain": 1
+        },
+        "green-efa": {
+          "agree": 0,
+          "disagree": 49,
+          "abstain": 0
+        },
+        "gue-ngl": {
+          "agree": 0,
+          "disagree": 38,
+          "abstain": 0
+        },
+        "esn": {
+          "agree": 2,
+          "disagree": 0,
+          "abstain": 23
+        },
+        "ni": {
+          "agree": 10,
+          "disagree": 4,
+          "abstain": 9
+        }
+      },
+      "totals": {
+        "agree": 445,
+        "disagree": 98
+      }
+    },
+    {
+      "id": 202454,
+      "date": "2026-12-15",
+      "title": "Simplification of some requirements and reduction of administrative burden in the areas of batteries and industrial emissions reporting (Omnibus VIII on environmental legislation)",
+      "type": "wetgeving",
+      "result": "rejected",
+      "resultLabel": "Verworpen",
+      "source": "https://howtheyvote.eu/votes/202454",
+      "votes": {
+        "epp": {
+          "agree": 0,
+          "disagree": 168,
+          "abstain": 0
+        },
+        "sd": {
+          "agree": 6,
+          "disagree": 115,
+          "abstain": 2
+        },
+        "pfe": {
+          "agree": 0,
+          "disagree": 76,
+          "abstain": 0
+        },
+        "ecr": {
+          "agree": 0,
+          "disagree": 74,
+          "abstain": 0
+        },
+        "renew": {
+          "agree": 1,
+          "disagree": 71,
+          "abstain": 0
+        },
+        "green-efa": {
+          "agree": 49,
+          "disagree": 0,
+          "abstain": 0
+        },
+        "gue-ngl": {
+          "agree": 39,
+          "disagree": 0,
+          "abstain": 0
+        },
+        "esn": {
+          "agree": 0,
+          "disagree": 26,
+          "abstain": 0
+        },
+        "ni": {
+          "agree": 5,
+          "disagree": 15,
+          "abstain": 3
+        }
+      },
+      "totals": {
+        "agree": 100,
+        "disagree": 545
+      }
+    },
+    {
+      "id": 201623,
+      "date": "2026-12-15",
+      "title": "Revised heat and fuel benchmark values for 2026-2030",
+      "type": "wetgeving",
+      "result": "accepted",
+      "resultLabel": "Aangenomen",
+      "source": "https://howtheyvote.eu/votes/201623",
+      "votes": {
+        "epp": {
+          "agree": 170,
+          "disagree": 0,
+          "abstain": 0
+        },
+        "sd": {
+          "agree": 115,
+          "disagree": 8,
+          "abstain": 0
+        },
+        "pfe": {
+          "agree": 49,
+          "disagree": 5,
+          "abstain": 22
+        },
+        "ecr": {
+          "agree": 74,
+          "disagree": 1,
+          "abstain": 0
+        },
+        "renew": {
+          "agree": 70,
+          "disagree": 1,
+          "abstain": 0
+        },
+        "green-efa": {
+          "agree": 2,
+          "disagree": 46,
+          "abstain": 1
+        },
+        "gue-ngl": {
+          "agree": 10,
+          "disagree": 29,
+          "abstain": 0
+        },
+        "esn": {
+          "agree": 25,
+          "disagree": 0,
+          "abstain": 2
+        },
+        "ni": {
+          "agree": 16,
+          "disagree": 4,
+          "abstain": 2
+        }
+      },
+      "totals": {
+        "agree": 531,
+        "disagree": 94
+      }
+    },
+    {
+      "id": 202335,
+      "date": "2026-12-15",
+      "title": "Revised heat and fuel benchmark values for 2026-2030",
+      "type": "wetgeving",
+      "result": "rejected",
+      "resultLabel": "Verworpen",
+      "source": "https://howtheyvote.eu/votes/202335",
+      "votes": {
+        "epp": {
+          "agree": 2,
+          "disagree": 169,
+          "abstain": 0
+        },
+        "sd": {
+          "agree": 2,
+          "disagree": 121,
+          "abstain": 0
+        },
+        "pfe": {
+          "agree": 0,
+          "disagree": 75,
+          "abstain": 0
+        },
+        "ecr": {
+          "agree": 0,
+          "disagree": 74,
+          "abstain": 0
+        },
+        "renew": {
+          "agree": 0,
+          "disagree": 72,
+          "abstain": 0
+        },
+        "green-efa": {
+          "agree": 45,
+          "disagree": 3,
+          "abstain": 1
+        },
+        "gue-ngl": {
+          "agree": 29,
+          "disagree": 0,
+          "abstain": 8
+        },
+        "esn": {
+          "agree": 0,
+          "disagree": 27,
+          "abstain": 0
+        },
+        "ni": {
+          "agree": 4,
+          "disagree": 18,
+          "abstain": 0
+        }
+      },
+      "totals": {
+        "agree": 82,
+        "disagree": 559
+      }
+    },
+    {
+      "id": 202996,
+      "date": "2026-12-15",
+      "title": "Restoration of the rule of law and fundamental values of the Union in Hungary (following the 2026 parliamentary elections)",
+      "type": "overig",
+      "result": "accepted",
+      "resultLabel": "Aangenomen",
+      "source": "https://howtheyvote.eu/votes/202996",
+      "votes": {
+        "epp": {
+          "agree": 160,
+          "disagree": 0,
+          "abstain": 3
+        },
+        "sd": {
+          "agree": 8,
+          "disagree": 1,
+          "abstain": 113
+        },
+        "pfe": {
+          "agree": 0,
+          "disagree": 73,
+          "abstain": 0
+        },
+        "ecr": {
+          "agree": 3,
+          "disagree": 61,
+          "abstain": 10
+        },
+        "renew": {
+          "agree": 72,
+          "disagree": 0,
+          "abstain": 0
+        },
+        "green-efa": {
+          "agree": 42,
+          "disagree": 0,
+          "abstain": 7
+        },
+        "gue-ngl": {
+          "agree": 2,
+          "disagree": 8,
+          "abstain": 27
+        },
+        "esn": {
+          "agree": 0,
+          "disagree": 22,
+          "abstain": 3
+        },
+        "ni": {
+          "agree": 6,
+          "disagree": 13,
+          "abstain": 3
+        }
+      },
+      "totals": {
+        "agree": 293,
+        "disagree": 178
+      }
+    },
+    {
       "id": 202903,
       "date": "2026-12-15",
-      "title": "Objection pursuant to Rule 115(2) and (3), and 4(c): maximum residue levels for cycloxydim, ethofumesate, folpet, mepiquat and quinmerac",
+      "title": "Objection pursuant to Rule 115(2) and (3), and (4)(c): maximum residue levels for cycloxydim, ethofumesate, folpet, mepiquat and quinmerac",
       "type": "overig",
-      "result": null,
-      "resultLabel": null,
+      "result": "rejected",
+      "resultLabel": "Verworpen",
       "source": "https://howtheyvote.eu/votes/202903",
       "votes": {
         "epp": {
@@ -1209,8 +1809,8 @@
       "date": "2026-12-15",
       "title": "Exemption of certain N2 electric vehicles from the requirement to install and use a speed limitation device (Omnibus IX on automotive)",
       "type": "wetgeving",
-      "result": null,
-      "resultLabel": null,
+      "result": "accepted",
+      "resultLabel": "Aangenomen",
       "source": "https://howtheyvote.eu/votes/201778",
       "votes": {
         "epp": {
@@ -1269,8 +1869,8 @@
       "date": "2026-12-15",
       "title": "EU rare disease action plan",
       "type": "initiatiefverslag",
-      "result": null,
-      "resultLabel": null,
+      "result": "accepted",
+      "resultLabel": "Aangenomen",
       "source": "https://howtheyvote.eu/votes/201716",
       "votes": {
         "epp": {
@@ -1325,132 +1925,12 @@
       }
     },
     {
-      "id": 201623,
-      "date": "2026-12-15",
-      "title": "EU Emissions Trading System: heat and fuel benchmark values for 2026–2030",
-      "type": "wetgeving",
-      "result": null,
-      "resultLabel": null,
-      "source": "https://howtheyvote.eu/votes/201623",
-      "votes": {
-        "epp": {
-          "agree": 170,
-          "disagree": 0,
-          "abstain": 0
-        },
-        "sd": {
-          "agree": 115,
-          "disagree": 8,
-          "abstain": 0
-        },
-        "pfe": {
-          "agree": 49,
-          "disagree": 5,
-          "abstain": 22
-        },
-        "ecr": {
-          "agree": 74,
-          "disagree": 1,
-          "abstain": 0
-        },
-        "renew": {
-          "agree": 70,
-          "disagree": 1,
-          "abstain": 0
-        },
-        "green-efa": {
-          "agree": 2,
-          "disagree": 46,
-          "abstain": 1
-        },
-        "gue-ngl": {
-          "agree": 10,
-          "disagree": 29,
-          "abstain": 0
-        },
-        "esn": {
-          "agree": 25,
-          "disagree": 0,
-          "abstain": 2
-        },
-        "ni": {
-          "agree": 16,
-          "disagree": 4,
-          "abstain": 2
-        }
-      },
-      "totals": {
-        "agree": 531,
-        "disagree": 94
-      }
-    },
-    {
-      "id": 202335,
-      "date": "2026-12-15",
-      "title": "EU Emissions Trading System: heat and fuel benchmark values for 2026–2030",
-      "type": "wetgeving",
-      "result": null,
-      "resultLabel": null,
-      "source": "https://howtheyvote.eu/votes/202335",
-      "votes": {
-        "epp": {
-          "agree": 2,
-          "disagree": 169,
-          "abstain": 0
-        },
-        "sd": {
-          "agree": 2,
-          "disagree": 121,
-          "abstain": 0
-        },
-        "pfe": {
-          "agree": 0,
-          "disagree": 75,
-          "abstain": 0
-        },
-        "ecr": {
-          "agree": 0,
-          "disagree": 74,
-          "abstain": 0
-        },
-        "renew": {
-          "agree": 0,
-          "disagree": 72,
-          "abstain": 0
-        },
-        "green-efa": {
-          "agree": 45,
-          "disagree": 3,
-          "abstain": 1
-        },
-        "gue-ngl": {
-          "agree": 29,
-          "disagree": 0,
-          "abstain": 8
-        },
-        "esn": {
-          "agree": 0,
-          "disagree": 27,
-          "abstain": 0
-        },
-        "ni": {
-          "agree": 4,
-          "disagree": 18,
-          "abstain": 0
-        }
-      },
-      "totals": {
-        "agree": 82,
-        "disagree": 559
-      }
-    },
-    {
       "id": 201691,
       "date": "2026-12-15",
-      "title": "Combating the sexual abuse and sexual exploitation of children and child sexual abuse material. Recast",
+      "title": "Combating the sexual abuse and sexual exploitation of children and child sexual abuse material (recast)",
       "type": "wetgeving",
-      "result": null,
-      "resultLabel": null,
+      "result": "accepted",
+      "resultLabel": "Aangenomen",
       "source": "https://howtheyvote.eu/votes/201691",
       "votes": {
         "epp": {
@@ -1509,8 +1989,8 @@
       "date": "2026-12-15",
       "title": "Clean corporate vehicles",
       "type": "wetgeving",
-      "result": null,
-      "resultLabel": null,
+      "result": "accepted",
+      "resultLabel": "Aangenomen",
       "source": "https://howtheyvote.eu/votes/202056",
       "votes": {
         "epp": {
@@ -1569,8 +2049,8 @@
       "date": "2026-12-15",
       "title": "Clean corporate vehicles",
       "type": "wetgeving",
-      "result": null,
-      "resultLabel": null,
+      "result": "rejected",
+      "resultLabel": "Verworpen",
       "source": "https://howtheyvote.eu/votes/202544",
       "votes": {
         "epp": {
@@ -1629,8 +2109,8 @@
       "date": "2026-12-15",
       "title": "CO2 emission performance standards for new light duty vehicles and vehicle labelling",
       "type": "wetgeving",
-      "result": null,
-      "resultLabel": null,
+      "result": "accepted",
+      "resultLabel": "Aangenomen",
       "source": "https://howtheyvote.eu/votes/201984",
       "votes": {
         "epp": {
@@ -1689,8 +2169,8 @@
       "date": "2026-12-15",
       "title": "CO2 emission performance standards for new light duty vehicles and vehicle labelling",
       "type": "wetgeving",
-      "result": null,
-      "resultLabel": null,
+      "result": "rejected",
+      "resultLabel": "Verworpen",
       "source": "https://howtheyvote.eu/votes/202336",
       "votes": {
         "epp": {
@@ -1742,186 +2222,6 @@
       "totals": {
         "agree": 92,
         "disagree": 542
-      }
-    },
-    {
-      "id": 202878,
-      "date": "2026-12-15",
-      "title": "Amending Regulations (EC) No 561/2006, (EU) 2018/858, (EU) 2019/2144 and (EU) 2024/1257 of the European Parliament and of the Council as regards the simplification of technical requirements and testing procedures for motor vehicles and repealing Council Directive 70/157/EEC and Regulation No 540/2014 of the European Parliament and of the Council",
-      "type": "wetgeving",
-      "result": null,
-      "resultLabel": null,
-      "source": "https://howtheyvote.eu/votes/202878",
-      "votes": {
-        "epp": {
-          "agree": 166,
-          "disagree": 0,
-          "abstain": 4
-        },
-        "sd": {
-          "agree": 121,
-          "disagree": 0,
-          "abstain": 2
-        },
-        "pfe": {
-          "agree": 0,
-          "disagree": 76,
-          "abstain": 0
-        },
-        "ecr": {
-          "agree": 0,
-          "disagree": 75,
-          "abstain": 1
-        },
-        "renew": {
-          "agree": 69,
-          "disagree": 0,
-          "abstain": 1
-        },
-        "green-efa": {
-          "agree": 4,
-          "disagree": 0,
-          "abstain": 45
-        },
-        "gue-ngl": {
-          "agree": 1,
-          "disagree": 6,
-          "abstain": 31
-        },
-        "esn": {
-          "agree": 0,
-          "disagree": 27,
-          "abstain": 0
-        },
-        "ni": {
-          "agree": 2,
-          "disagree": 12,
-          "abstain": 8
-        }
-      },
-      "totals": {
-        "agree": 363,
-        "disagree": 196
-      }
-    },
-    {
-      "id": 201647,
-      "date": "2026-12-15",
-      "title": "Amending Regulation (EU) 2023/1542 and Regulation (EU) 2024/1244 as regards simplification of some requirements and reduction of administrative burden",
-      "type": "wetgeving",
-      "result": null,
-      "resultLabel": null,
-      "source": "https://howtheyvote.eu/votes/201647",
-      "votes": {
-        "epp": {
-          "agree": 167,
-          "disagree": 1,
-          "abstain": 1
-        },
-        "sd": {
-          "agree": 114,
-          "disagree": 6,
-          "abstain": 3
-        },
-        "pfe": {
-          "agree": 9,
-          "disagree": 0,
-          "abstain": 67
-        },
-        "ecr": {
-          "agree": 73,
-          "disagree": 0,
-          "abstain": 1
-        },
-        "renew": {
-          "agree": 70,
-          "disagree": 0,
-          "abstain": 1
-        },
-        "green-efa": {
-          "agree": 0,
-          "disagree": 49,
-          "abstain": 0
-        },
-        "gue-ngl": {
-          "agree": 0,
-          "disagree": 38,
-          "abstain": 0
-        },
-        "esn": {
-          "agree": 2,
-          "disagree": 0,
-          "abstain": 23
-        },
-        "ni": {
-          "agree": 10,
-          "disagree": 4,
-          "abstain": 9
-        }
-      },
-      "totals": {
-        "agree": 445,
-        "disagree": 98
-      }
-    },
-    {
-      "id": 202454,
-      "date": "2026-12-15",
-      "title": "Amending Regulation (EU) 2023/1542 and Regulation (EU) 2024/1244 as regards simplification of some requirements and reduction of administrative burden",
-      "type": "wetgeving",
-      "result": null,
-      "resultLabel": null,
-      "source": "https://howtheyvote.eu/votes/202454",
-      "votes": {
-        "epp": {
-          "agree": 0,
-          "disagree": 168,
-          "abstain": 0
-        },
-        "sd": {
-          "agree": 6,
-          "disagree": 115,
-          "abstain": 2
-        },
-        "pfe": {
-          "agree": 0,
-          "disagree": 76,
-          "abstain": 0
-        },
-        "ecr": {
-          "agree": 0,
-          "disagree": 74,
-          "abstain": 0
-        },
-        "renew": {
-          "agree": 1,
-          "disagree": 71,
-          "abstain": 0
-        },
-        "green-efa": {
-          "agree": 49,
-          "disagree": 0,
-          "abstain": 0
-        },
-        "gue-ngl": {
-          "agree": 39,
-          "disagree": 0,
-          "abstain": 0
-        },
-        "esn": {
-          "agree": 0,
-          "disagree": 26,
-          "abstain": 0
-        },
-        "ni": {
-          "agree": 5,
-          "disagree": 15,
-          "abstain": 3
-        }
-      },
-      "totals": {
-        "agree": 100,
-        "disagree": 545
       }
     },
     {

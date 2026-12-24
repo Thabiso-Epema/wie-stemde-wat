@@ -3,7 +3,7 @@
     "province": "Noord-Brabant",
     "body": "Provinciale Staten",
     "term": "2023-2027",
-    "generated_at": "2026-12-17T15:17:48+00:00",
+    "generated_at": "2026-12-24T14:32:56+00:00",
     "source": "https://noordbrabant.bestuurlijkeinformatie.nl",
     "sourceName": "",
     "license": "Open data - Provincie Noord-Brabant (iBabs publieksportaal)",
@@ -28266,7 +28266,7 @@
       "type": "motie",
       "result": "accepted",
       "resultLabel": "Aangenomen",
-      "source": "https://noordbrabant.bestuurlijkeinformatie.nl/Reports/Item/a2ac448e-33a3-48f9-bc29-2ac1c0f66ebf",
+      "source": "https://noordbrabant.bestuurlijkeinformatie.nl/Reports/Item/01b04d08-aef9-4436-a5ce-a163bef80388",
       "votes": {
         "50plus": {
           "agree": 1,
